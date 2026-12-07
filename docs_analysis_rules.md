@@ -12,3 +12,4 @@
 - Benchmark 34: Updated commit frequency and language distribution report rules 
 - Benchmark 37: Updated commit frequency and language distribution report rules 
 - Benchmark 40: Updated commit frequency and language distribution report rules 
+- Benchmark 43: Updated commit frequency and language distribution report rules 
