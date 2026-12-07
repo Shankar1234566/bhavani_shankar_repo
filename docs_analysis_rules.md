@@ -18,3 +18,4 @@
 - Benchmark 52: Updated commit frequency and language distribution report rules 
 - Benchmark 55: Updated commit frequency and language distribution report rules 
 - Benchmark 58: Updated commit frequency and language distribution report rules 
+- Benchmark 61: Updated commit frequency and language distribution report rules 
