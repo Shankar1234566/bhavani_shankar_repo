@@ -23,3 +23,4 @@
 - Benchmark 67: Updated commit frequency and language distribution report rules 
 - Benchmark 70: Updated commit frequency and language distribution report rules 
 - Benchmark 73: Updated commit frequency and language distribution report rules 
+- Benchmark 76: Updated commit frequency and language distribution report rules 
