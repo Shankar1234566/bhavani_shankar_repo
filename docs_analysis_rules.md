@@ -1,0 +1,1 @@
+- Benchmark 1: Updated commit frequency and language distribution report rules 
