@@ -3,3 +3,4 @@
 - Benchmark 7: Updated commit frequency and language distribution report rules 
 - Benchmark 10: Updated commit frequency and language distribution report rules 
 - Benchmark 13: Updated commit frequency and language distribution report rules 
+- Benchmark 16: Updated commit frequency and language distribution report rules 
