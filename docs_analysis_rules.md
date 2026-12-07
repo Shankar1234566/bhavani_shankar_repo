@@ -29,3 +29,4 @@
 - Benchmark 85: Updated commit frequency and language distribution report rules 
 - Benchmark 88: Updated commit frequency and language distribution report rules 
 - Benchmark 91: Updated commit frequency and language distribution report rules 
+- Benchmark 94: Updated commit frequency and language distribution report rules 
